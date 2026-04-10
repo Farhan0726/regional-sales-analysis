@@ -123,6 +123,8 @@ This project demonstrates how data analytics can uncover actionable insights in 
 ## 👤 Author
 
 **Mohd Farhan**
+
+
  Aspiring Data Analyst
 
 ---
